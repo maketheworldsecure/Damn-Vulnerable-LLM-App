@@ -1,4 +1,4 @@
-# ☢ Uranium235 — LLM Security Range
+# ☢ Uranium235 — Damn Vulnerable LLM App
 
 > **A hands-on training range for the OWASP Top 10 for LLM Applications (2025)**
 
