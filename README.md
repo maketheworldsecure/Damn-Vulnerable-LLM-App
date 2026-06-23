@@ -46,7 +46,7 @@ Uranium235 is the LLM-era cousin of DVWA / WebGoat. Pick a risk, fire a real att
 ```bash
 # 1. Clone / download the repo
 git clone <repo-url>
-cd uranium235
+cd Damn-Vulnerable-LLM-App
 
 # 2. Install the single dependency
 pip install -r requirements.txt
