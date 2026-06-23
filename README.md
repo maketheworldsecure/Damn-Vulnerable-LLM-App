@@ -65,8 +65,8 @@ open http://127.0.0.1:5000
 docker compose up --build
 
 # Or with plain Docker
-docker build -t uranium235 .
-docker run -p 5000:5000 uranium235
+docker build -t Damn-Vulnerable-LLM-App .
+docker run -p 5000:5000 Damn-Vulnerable-LLM-App
 ```
 
 Then open **http://localhost:5000** in your browser.
