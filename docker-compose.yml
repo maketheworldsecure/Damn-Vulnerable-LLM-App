@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  uranium235:
+    build: .
+    container_name: uranium235
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      - PYTHONUNBUFFERED=1
