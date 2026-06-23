@@ -1,12 +1,9 @@
-
-<img width="2222" height="599" alt="image" src="https://github.com/user-attachments/assets/6781f1f8-6290-4ac4-b300-c880ddc51c82" />
-
-
+<img width="1094" height="442" alt="image" src="https://github.com/user-attachments/assets/ada24d88-7730-49b5-9d64-f3ee88a0a0e4" />
 
 
 # ☢ Uranium235 — LLM Security Range
 
-> **A hands-on training range for the OWASP Top 10 for LLM Applications (2025)**
+> **A hands-on training range for the OWASP Top 10 for LLM Applications **
 
 Uranium235 is the LLM-era cousin of DVWA / WebGoat. Pick a risk, fire a real attack at a deliberately vulnerable simulated model, watch it succeed — then see the same input blocked by the mitigations. No real model, no API keys, no external calls. Everything runs in-process on your machine.
 
